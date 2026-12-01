@@ -1,0 +1,75 @@
+@import url("https://fonts.googleapis.com/css2?family=Anek+Odia:wght@800&family=Montserrat:wght@700&family=Noto+Sans:ital,wght@0,400;0,700;1,400&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #100c0a;
+  --color-ink-2: #1a1410;
+  --color-panel: #241c17;
+  --color-line: #3c3128;
+  --color-ivory: #f4efe6;
+  --color-ivory-dim: #d8cfc0;
+  --color-clay: #a89886;
+  --color-gold: #c6a15b;
+  --color-gold-2: #e6cc8e;
+  --font-display: "Montserrat", "Noto Sans", sans-serif;
+  --font-sans: "Noto Sans", "Segoe UI", sans-serif;
+  --font-menu: "Anek Odia", "Noto Sans", sans-serif;
+  --radius-card: 2px;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: var(--color-ink);
+    color: var(--color-ivory);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background: var(--color-ink);
+    color: var(--color-ivory);
+    min-height: 100vh;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-ink);
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+@utility font-menu {
+  font-family: var(--font-menu);
+  font-weight: 800;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
