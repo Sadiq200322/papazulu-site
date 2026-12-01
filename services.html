@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Services · Papa Zulu</title>
+<meta name="description" content="Papa Zulu. Love, protection, rings, cleansing and court work on a video call. Videos, photos and client notes. Calls and WhatsApp +44 7307 377449.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Odia:wght@800&family=Montserrat:wght@700&family=Noto+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#100c0a;--ink2:#1a1410;--panel:#241c17;--line:#3c3128;--ivory:#f4efe6;--dim:#d8cfc0;--clay:#a89886;--gold:#c6a15b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--ivory);font-family:"Noto Sans",sans-serif}
+a{color:inherit;text-decoration:none}
+img,video{max-width:100%;display:block}
+.banner{text-align:center;padding:10px 14px;background:var(--ink2);color:var(--clay);font-size:13px;line-height:1.45}
+header{position:sticky;top:0;z-index:20;background:rgba(16,12,10,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.bar{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.bar img.logo{height:48px;width:auto}
+nav{display:flex;gap:8px;flex-wrap:wrap;padding:0 16px 12px}
+nav a{font-family:"Anek Odia",sans-serif;font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:var(--clay);border:1px solid var(--line);padding:8px 10px}
+nav a.on,nav a:hover{color:var(--ink);background:var(--gold);border-color:var(--gold)}
+.wa{margin-left:auto;background:var(--gold);color:var(--ink);font-weight:700;padding:10px 14px;white-space:nowrap}
+h1,h2,h3{font-family:Montserrat,sans-serif;font-weight:700;margin:0 0 8px}
+h1{font-size:clamp(34px,7vw,62px);line-height:1.02}
+h2{font-size:clamp(28px,5vw,46px);line-height:1.08}
+.kicker{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font-size:12px}
+.hero{position:relative;min-height:78vh;display:flex;align-items:flex-end}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(to top,#100c0a 8%,rgba(16,12,10,.25) 55%,rgba(0,0,0,.25))}
+.hero .copy{position:relative;max-width:640px;margin:0 16px 28px;background:rgba(16,12,10,.82);padding:22px}
+.hero p{font-size:18px;line-height:1.55}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.btn{display:inline-flex;min-height:44px;align-items:center;background:var(--gold);color:var(--ink);font-weight:700;padding:10px 16px}
+.ghost{display:inline-flex;min-height:44px;align-items:center;border:1px solid rgba(244,239,230,.4);padding:10px 16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));border-bottom:1px solid var(--line)}
+.facts li{list-style:none;padding:18px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts strong{display:block;font-family:Montserrat,sans-serif;font-size:26px;color:var(--gold)}
+.wrap{padding:28px 16px 72px;max-width:1100px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line)}
+.card img{width:100%;height:180px;object-fit:cover}
+.card div,.pad{padding:14px}
+.clay{color:var(--clay)}
+.gold{color:var(--gold)}
+.split{display:grid;gap:18px}
+@media(min-width:800px){.split{grid-template-columns:1fr 1fr}}
+.list a,.list button{display:flex;width:100%;text-align:left;gap:12px;align-items:center;padding:14px;background:transparent;color:inherit;border:0;border-bottom:1px solid var(--line);font:inherit;cursor:pointer}
+.list .n{font-family:Montserrat,sans-serif;color:var(--gold);font-size:22px;width:42px}
+.stage{background:#000;border:1px solid var(--line)}
+.stage video{width:100%;aspect-ratio:16/9;background:#000}
+.player-bar{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 14px;border-top:1px solid var(--line)}
+.note img{width:100%;max-height:520px;object-fit:contain;object-position:top;background:#000}
+.faq{border-top:1px solid var(--line);padding:16px 0}
+.faq dt{font-family:Montserrat,sans-serif;font-size:22px;margin-bottom:6px}
+footer{padding:24px 16px 96px;color:var(--clay);border-top:1px solid var(--line)}
+.dock{position:fixed;right:12px;bottom:12px;background:var(--gold);color:var(--ink);font-weight:700;padding:12px 16px;z-index:30}
+.service{display:grid;gap:12px;border-top:1px solid var(--line);padding:22px 0}
+@media(min-width:760px){.service{grid-template-columns:220px 1fr}}
+.service img{width:100%;height:160px;object-fit:cover}
+</style>
+</head>
+<body>
+<div class="banner">Official only · Calls and WhatsApp +44 7307 377449 · papazulu@gmail.com</div>
+<header>
+  <div class="bar">
+    <a href="index.html"><img class="logo" src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/brand.jpg" alt="Papazulu, a great spiritualist"></a>
+    <a class="wa" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU">WhatsApp</a>
+  </div>
+  <nav><a class="" href="index.html">Home</a><a class="on" href="services.html">Services</a><a class="" href="videos.html">Videos</a><a class="" href="photos.html">Photos</a><a class="" href="clients.html">Clients</a><a class="" href="shipments.html">Shipments</a><a class="" href="consult.html">Consult</a></nav>
+</header>
+<main class="wrap"><p class="kicker">Services</p><h1>The workings.</h1><p class="clay">Every ritual is on a video call. Adults 18+. If nothing reflects in two to three days, the fee comes back.</p>
+  <article class="service" id="love-spell">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/ring.jpg" alt="Candles arranged around a red heart on a wooden table">
+        <div>
+          <p class="gold">Love</p>
+          <h2>Love Spells</h2>
+          <p>Private love workings for people who want a bond clarified, mended, or begun.</p>
+          <p class="clay">Love does not arrive in one shape. Some situations need a slow binding of intention. Others are simple and should start moving without a cupboard full of herbs. Papa Zulu reads the case first, then chooses the working — not a copied script from the internet.</p><p class="clay">He does not blend this with fear tactics. You tell him what is true: who the person is, how long you have known them, and what you actually want. The session is on video so you see the work, and so no one can pretend to be him with a stolen photograph.</p><p class="clay">If the case is a marriage, a third person, or a partner who has gone silent, look at the more specific services. A general love spell is the right start when the feeling is still intact and you need it steadied.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Love%20Spells">WhatsApp about Love Spells</a></p>
+        </div>
+      </article><article class="service" id="bring-back-lost-lover">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/p1.jpg" alt="A carved metal stamp held over a ritual table">
+        <div>
+          <p class="gold">Love</p>
+          <h2>Bring Back a Lost Lover</h2>
+          <p>For a separation that still hurts, when you want that person to turn back toward you.</p>
+          <p class="clay">Losing someone you still love can split ordinary days in half. Papa Zulu’s bring-back work is for that specific wound: a lover who left, went quiet, or was pulled into another bond.</p><p class="clay">On the current practice, a straightforward case can be paired with a forgive-and-forget working. If the person is married, he treats that as a heavier casting and says so before you pay — not after.</p><p class="clay">You stay on the video call for the ritual. He does not ask you to perform a dangerous rite at home, and he does not promise a millionaire ending. He promises the lover’s situation turns, on his stated timeline, or the money comes back.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Bring%20Back%20a%20Lost%20Lover">WhatsApp about Bring Back a Lost Lover</a></p>
+        </div>
+      </article><article class="service" id="love-attraction">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/hero-weave.jpg" alt="Close view of red and green fiber being worked by hand">
+        <div>
+          <p class="gold">Love</p>
+          <h2>Love Attraction</h2>
+          <p>A drawing-in working. It opens attention. It is not the same thing as a love spell.</p>
+          <p class="clay">Some people do not want to wait and see whether a meeting becomes anything. An attraction working is the narrower tool: it is meant to draw a specific adult toward you, romantically or physically.</p><p class="clay">Papa Zulu is plain about the limit, and this page keeps it. Attraction can open the door. It does not guarantee the person falls in love, stays, or leaves someone else. If that is what you need, the love spell or the bring-back service is the honest choice.</p><p class="clay">This is for adults only. He will not take a case involving anyone under 18, and he performs the work on a video call so you are not handed a shopping list of materials and left alone.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Love%20Attraction">WhatsApp about Love Attraction</a></p>
+        </div>
+      </article><article class="service" id="obsession-spell">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/logo.jpg" alt="Papa Zulu mark: hands working ritual fiber">
+        <div>
+          <p class="gold">Love</p>
+          <h2>Devotion Spell</h2>
+          <p>When a partner’s attention has drifted and you want it gathered back onto the bond.</p>
+          <p class="clay">On the old site this was called an obsession spell. The work is the same practice: a strong love working for the moment a partner is looking elsewhere, or has gone weeks without really seeing you.</p><p class="clay">It is not a toy and it is not something to copy from a forum. Papa Zulu handles it himself, on video, after you describe what changed. The aim he states is simple — their mind returns to you, and the love has a chance to stand up again.</p><p class="clay">If what you actually need is for cheating to stop, or for a marriage to be protected, use those services. This one is about attention and devotion, for adults who are already in the story.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Devotion%20Spell">WhatsApp about Devotion Spell</a></p>
+        </div>
+      </article><article class="service" id="same-sex-love">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/ring.jpg" alt="Candles arranged around a red heart on a wooden table">
+        <div>
+          <p class="gold">Love</p>
+          <h2>Same-Sex Love</h2>
+          <p>Love workings for gay and lesbian relationships, with no ceiling placed on who love is for.</p>
+          <p class="clay">Papa Zulu’s position is that love does not have a permitted shape. These workings are for same-sex couples and for a person who wants a same-sex love to begin, deepen, or survive a rough season.</p><p class="clay">The session is private. You do not have to translate your life into someone else’s vocabulary. Tell him whether this is a new person, a partner you are fighting to keep, or a bond that went cold.</p><p class="clay">As with every service here, the ritual is on a video call, the stated window is two to three days, and a refund applies if there is no result. Adults only.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Same-Sex%20Love">WhatsApp about Same-Sex Love</a></p>
+        </div>
+      </article><article class="service" id="marriage-commitment">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/p1.jpg" alt="A carved metal stamp held over a ritual table">
+        <div>
+          <p class="gold">Love</p>
+          <h2>Marriage &amp; Commitment</h2>
+          <p>For a love you intend to keep, and to shield from whatever is trying to split it.</p>
+          <p class="clay">Plenty of people love deeply and still cannot get a clear commitment back. This working is for the client who is ready, and who wants the relationship held — not vaguely hoped for.</p><p class="clay">Papa Zulu uses it to steady a couple against outside pressure: family interference, a third person, or a fear of marriage that is not the same thing as a lack of love.</p><p class="clay">It is a video-call ritual. If the case is a divorce you need, that is a different service. If the case is a partner who keeps leaving, say that at the start so he does not sell you the wrong working.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Marriage%20%26%20Commitment">WhatsApp about Marriage &amp; Commitment</a></p>
+        </div>
+      </article><article class="service" id="stop-cheating">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/cleanse.jpg" alt="Smoke rising from a bound herb bundle during a cleansing">
+        <div>
+          <p class="gold">Love</p>
+          <h2>Stop Cheating</h2>
+          <p>A faithfulness working when a third person, or the fear of one, is eating the relationship.</p>
+          <p class="clay">Papa Zulu treats faithfulness as its own working, not a footnote on a love spell. Clients come when a partner is involved with someone else, or when suspicion has become the whole climate of the house.</p><p class="clay">He times the ritual to the aim. Banishing a third person is not the same operation as drawing a partner closer. You do not have to know moon phases. That is his job on the call.</p><p class="clay">The result he describes from past clients is a change in behavior — calls returning, the affair losing its grip — inside his usual two-to-three-day window, or the fee is refunded.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Stop%20Cheating">WhatsApp about Stop Cheating</a></p>
+        </div>
+      </article><article class="service" id="divorce-spell">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/hero-weave.jpg" alt="Close view of red and green fiber being worked by hand">
+        <div>
+          <p class="gold">Love</p>
+          <h2>Divorce Spell</h2>
+          <p>For a marriage that is harming you or someone you are responsible for, and needs to end cleanly.</p>
+          <p class="clay">Papa Zulu is explicit that a divorce spell is sometimes the kind thing. A marriage can injure a person, or a child, or a sibling standing next to it. The working is meant to bring the marriage to an end without adding fresh harm.</p><p class="clay">His practice is to follow the separation with a love and success working so the person is not left in the wreckage. That sequence is part of the service, not an upsell invented on this page.</p><p class="clay">This is not for punishing an ex. If you want a partner to stay, choose the commitment or bring-back service instead. If you are unsure, book a consultation and say so.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Divorce%20Spell">WhatsApp about Divorce Spell</a></p>
+        </div>
+      </article><article class="service" id="magic-rings">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/ring.jpg" alt="Candles arranged around a red heart on a wooden table">
+        <div>
+          <p class="gold">Prosperity</p>
+          <h2>Magic Rings</h2>
+          <p>Two rings: one for love, one for money. Papa Zulu says the effect shows in about two days.</p>
+          <p class="clay">The ring is the object people ask for when they want something they can wear, not only a ritual they remember. There are two: the Love Magic Ring and the Magic Money Ring.</p><p class="clay">The spell is still performed on a video call. The ring is prepared and shipped. A correct name, address, and contact are required — packages sent to a guess do not come back, and impersonators love a confused address.</p><p class="clay">Papa Zulu’s claim for this item is direct: the ring’s work shows in about two days. If it does not, his refund policy applies. Read the shipment page before you pay for any physical item.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Magic%20Rings">WhatsApp about Magic Rings</a></p>
+        </div>
+      </article><article class="service" id="magic-wallet">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/p1.jpg" alt="A carved metal stamp held over a ritual table">
+        <div>
+          <p class="gold">Prosperity</p>
+          <h2>Magic Wallet</h2>
+          <p>A carried object for money work, aimed at counsel, support, and an easier road to provision.</p>
+          <p class="clay">The Magic Wallet is for clients who want a physical ally in money matters — fame, fortune, and day-to-day provision, in the language Papa Zulu uses — rather than a one-time spoken rite.</p><p class="clay">He describes it as a way to reach ancestral help for financial counsel and support. It is prepared in ritual on video, then shipped. You must send a real address.</p><p class="clay">No working here is a lottery ticket. His own financial teaching is that spells open doors and loosen a stuck mind about money. The wallet belongs to that idea.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Magic%20Wallet">WhatsApp about Magic Wallet</a></p>
+        </div>
+      </article><article class="service" id="financial-issues">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/logo.jpg" alt="Papa Zulu mark: hands working ritual fiber">
+        <div>
+          <p class="gold">Prosperity</p>
+          <h2>Financial Path</h2>
+          <p>Work aimed at blocked income, a harsh mind about money, and doors that should already be open.</p>
+          <p class="clay">Papa Zulu does not sell the fantasy that a million dollars falls out of the sky. He says effective money work takes the easier road: doors open, effort lands, and the beliefs that keep a person broke start to loosen.</p><p class="clay">Clients bring the real story — debt, a business that stalled, a fear that wealth is evil or that poverty is a test they must endure. The ritual is on video. You are not left with a candle and a wish.</p><p class="clay">If the need is a company rather than a personal purse, use the business boost. If you want an object you can carry, ask about the money ring or the magic wallet.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Financial%20Path">WhatsApp about Financial Path</a></p>
+        </div>
+      </article><article class="service" id="business-boost">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/hero-weave.jpg" alt="Close view of red and green fiber being worked by hand">
+        <div>
+          <p class="gold">Prosperity</p>
+          <h2>Business Boost</h2>
+          <p>For sales, new clients, and a company that needs obstacles moved out of the road.</p>
+          <p class="clay">A business boost is Papa Zulu’s working for owners who need trade to move: more sales, clients who actually arrive, and a path through a season that has been all obstruction.</p><p class="clay">He also frames it as a sharpening of instinct, so decisions in the shop or the company are less blind. It is not a substitute for doing the work. It is the spiritual side of clearing the road.</p><p class="clay">Tell him what the business is, where it is stuck, and what “better” would look like in plain numbers or plain days. The ritual is on the call.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Business%20Boost">WhatsApp about Business Boost</a></p>
+        </div>
+      </article><article class="service" id="promotion">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/cleanse.jpg" alt="Smoke rising from a bound herb bundle during a cleansing">
+        <div>
+          <p class="gold">Prosperity</p>
+          <h2>Promotion</h2>
+          <p>Personal advancement — a post, a title, a reputation — distinct from boosting a whole company.</p>
+          <p class="clay">The old homepage listed promotion beside business spells and then never gave it a page. This is that page. It is for a person, not a storefront: a job, a rank, a name that should be taken seriously.</p><p class="clay">Papa Zulu treats it as a focused prosperity working. You name the post or the recognition you are after, and who stands in the way if someone does. He does the ritual on video.</p><p class="clay">If the problem is the whole business failing, choose Business Boost. If the problem is your own chair at the table, start here.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Promotion">WhatsApp about Promotion</a></p>
+        </div>
+      </article><article class="service" id="cleansing">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/cleanse.jpg" alt="Smoke rising from a bound herb bundle during a cleansing">
+        <div>
+          <p class="gold">Protection</p>
+          <h2>Cleansing</h2>
+          <p>Smoke, herbs, and a proper ritual to lift the residue of fights, bad luck, and heavy rooms.</p>
+          <p class="clay">Cleansing is the work people postpone while they argue with the feeling that a room, a run of luck, or a body has gone wrong. Papa Zulu treats it as foundational, not decorative.</p><p class="clay">Smoke purification is the form most people know. He does not force white sage on a client who does not want it. Other herbs do the same job in his practice, and he chooses them.</p><p class="clay">A cleansing is often the right first step before love or money work, especially if the client feels watched, tired, or stuck for no ordinary reason. It is done on video.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Cleansing">WhatsApp about Cleansing</a></p>
+        </div>
+      </article><article class="service" id="protection">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/logo.jpg" alt="Papa Zulu mark: hands working ritual fiber">
+        <div>
+          <p class="gold">Protection</p>
+          <h2>Protection</h2>
+          <p>A shield for a person, a home, a child in your care, or a journey that does not feel safe.</p>
+          <p class="clay">Protection is one of the services named in every old title tag and missing as its own page. It is the working for when you need a cover: a person who wishes you ill, a house that does not feel like yours, a trip you dread.</p><p class="clay">Papa Zulu performs it on video. You describe who or what you want kept out. He does not ask you to bind a spirit by yourself.</p><p class="clay">If you believe a specific working was thrown at you, the black-magic removal page is the closer fit. Protection is the shield. Removal is the cleaning of something already in the house.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Protection">WhatsApp about Protection</a></p>
+        </div>
+      </article><article class="service" id="black-magic-removal">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/p1.jpg" alt="A carved metal stamp held over a ritual table">
+        <div>
+          <p class="gold">Protection</p>
+          <h2>Black Magic Removal</h2>
+          <p>For clients who believe a working was placed on them, their health, their love, or their money.</p>
+          <p class="clay">People write to Papa Zulu convinced that a rival, an ex, or a relative paid for something to sit on their life. Removal is the service for that belief: identify it, lift it, and close with protection so the same road is not open tomorrow.</p><p class="clay">He does not publish a counter-spell for you to attempt. The session is on video, in his hands. If the feeling is only heaviness and bad luck, a plain cleansing may be enough — he will say so.</p><p class="clay">This page is not medical care. If you are ill, see a doctor as well. Spiritual removal is what he offers; it does not replace a clinic.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Black%20Magic%20Removal">WhatsApp about Black Magic Removal</a></p>
+        </div>
+      </article><article class="service" id="binding-spell">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/hero-weave.jpg" alt="Close view of red and green fiber being worked by hand">
+        <div>
+          <p class="gold">Protection</p>
+          <h2>Binding Spell</h2>
+          <p>To hold a person or a spirit so they cannot harm you, someone you love, or themselves.</p>
+          <p class="clay">A binding, in Papa Zulu’s practice, is a holding. It is used so a person or a spirit cannot injure you, someone else, or themselves. It is a restraint, not a toy and not a love charm.</p><p class="clay">He warns, and this page repeats it, that spirits tend to tie back to the caster. That is why he will not hand you the method. If a binding is warranted, he does it, and he has a plan for what happens after.</p><p class="clay">Clients have described relationship bindings used when a spouse would not stop straying. Say clearly if the aim is protection from harm or faithfulness. They are not the same job.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Binding%20Spell">WhatsApp about Binding Spell</a></p>
+        </div>
+      </article><article class="service" id="voodoo">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/logo.jpg" alt="Papa Zulu mark: hands working ritual fiber">
+        <div>
+          <p class="gold">Protection</p>
+          <h2>Voodoo Workings</h2>
+          <p>The tradition behind much of the practice: video-call ritual, not a costume and not a curse menu.</p>
+          <p class="clay">Voodoo is named in the old site title and then left unexplained. Papa Zulu’s practice sits in that stream of ancestral ritual: objects, photographs, candles, herbs, and a working done while you watch.</p><p class="clay">This is not a catalog of curses and it is not a kit. If you need love, money, cleansing, protection, or a matter settled, pick that service. The voodoo page exists so the word on the old homepage finally has a home, and so you know the ritual is his.</p><p class="clay">Anyone selling “Papa Zulu voodoo” from another number is using his videos. Use the WhatsApp and the phone printed here.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Voodoo%20Workings">WhatsApp about Voodoo Workings</a></p>
+        </div>
+      </article><article class="service" id="court-case">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/p1.jpg" alt="A carved metal stamp held over a ritual table">
+        <div>
+          <p class="gold">Matters</p>
+          <h2>Court Case</h2>
+          <p>A justice working for a case, a hearing, or a charge the client says they should not be carrying.</p>
+          <p class="clay">Papa Zulu offers a justice working for people standing in front of a court: a case that feels stacked, a charge they say is not theirs, a hearing that will not move.</p><p class="clay">Traditional court workings use the names involved, sweetness asked of the judge, and oils associated with a fair hearing. You do not assemble that jar. He does, on the video call, after you tell him the truth of the case.</p><p class="clay">Hire a lawyer if you need one. This service is spiritual. It is not legal advice, and it is not a promise that a sentence disappears. His claim is the same as the rest of the site: a result on his timeline, or a refund.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Court%20Case">WhatsApp about Court Case</a></p>
+        </div>
+      </article><article class="service" id="land-disputes">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/hero-weave.jpg" alt="Close view of red and green fiber being worked by hand">
+        <div>
+          <p class="gold">Matters</p>
+          <h2>Land Disputes</h2>
+          <p>Family land, a grabbed plot, or a court fight over ground that should already be settled.</p>
+          <p class="clay">Land fights break families. Papa Zulu’s page for this began as a story of siblings and acres that a firstborn would not share, and a court that never finished the argument. The service is for that kind of knot.</p><p class="clay">He says he can work to stop someone taking land, and to support a client who wants a just share when the matter is already before a court. Contact him with the place, the people, and where the case sits.</p><p class="clay">This is not a survey and not a bribe. It is a ritual on video. If papers and lawyers are required where you live, keep them. The spiritual work sits beside that, not instead of a title deed.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Land%20Disputes">WhatsApp about Land Disputes</a></p>
+        </div>
+      </article><article class="service" id="lost-items">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/cleanse.jpg" alt="Smoke rising from a bound herb bundle during a cleansing">
+        <div>
+          <p class="gold">Matters</p>
+          <h2>Lost Items &amp; Debts</h2>
+          <p>For property, people, or money that vanished — stolen, misplaced, or simply never paid.</p>
+          <p class="clay">Clients ask Papa Zulu to recover what left: a lost object, a stolen good, a person who disappeared from reach, or money someone refuses to pay back.</p><p class="clay">The old page published a home spell and told the reader to burn a slip of paper. This remake does not. If you want the work done, you book him. He uses herbs and the ritual on a video call, and you describe the item in detail.</p><p class="clay">Have the name of the thing, when it went, and who may be holding it if you know. That is the brief. Shipping details are not required unless a prepared object is part of your case.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Lost%20Items%20%26%20Debts">WhatsApp about Lost Items &amp; Debts</a></p>
+        </div>
+      </article><article class="service" id="reckoning">
+        <img src="https://raw.githubusercontent.com/Sadiq200322/papazulu-site/main/public/media/logo.jpg" alt="Papa Zulu mark: hands working ritual fiber">
+        <div>
+          <p class="gold">Matters</p>
+          <h2>Reckoning</h2>
+          <p>For a betrayal you want answered. Papa Zulu’s own limit: no real harm to the other person.</p>
+          <p class="clay">The old site called this a revenge spell and described curses. This page keeps the service and drops the dare. Some clients come after cheating, theft, or a public humiliation and want the situation to turn back on the person who caused it.</p><p class="clay">Papa Zulu’s own condition, copied here on purpose: use it only if you are certain it will not cause your foes any real harm. He will not teach you a rite, and this site will not print one. If you are in danger, contact local authorities. If you want to be covered rather than to strike back, start with protection or removal.</p><p class="clay">Adults only. The session is a video call. His refund promise is the same as every other service: a result in two to three days, or the money is returned.</p>
+          <p><a class="btn" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU%20%E2%80%94%20Reckoning">WhatsApp about Reckoning</a></p>
+        </div>
+      </article>
+  </main>
+<footer>
+  <p>Beware of people using Papa Zulu’s name, photos, and videos. The only lines are the phone, WhatsApp, and email on this site.</p>
+  <p>Calls and WhatsApp: <a href="tel:+447307377449">+44 7307 377449</a> · <a href="mailto:papazulu@gmail.com">papazulu@gmail.com</a></p>
+  <p>Not medical, legal, or financial advice. Adults 18+ only. If nothing reflects in two to three days, the fee comes back.</p>
+</footer>
+<a class="dock" href="https://wa.me/447307377449?text=I%20NEED%20ASSISTANCE%20PAPA%20ZULU">WhatsApp</a>
+</body>
+</html>
